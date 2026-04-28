@@ -1,2 +1,14 @@
-# Disease_Prediction_Model.ipynb
-This project builds a disease prediction model using Logistic Regression to classify whether a person has a disease based on medical data, evaluated using classification metrics.
+# Disease Prediction Model
+
+This project predicts whether a person has a disease using machine learning.
+
+Algorithm: Logistic Regression  
+Dataset: Diabetes dataset  
+
+Model Performance:
+- Evaluated using Precision, Recall, and F1-score  
+
+Tools:
+- Python
+- Pandas
+- Scikit-learn
